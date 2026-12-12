@@ -5,9 +5,9 @@ NAME:Tampa Calendar - Neighborhood Events
 X-WR-CALNAME:Tampa Calendar - Neighborhood Events
 X-WR-CALDESC:Community events in Tampa for Neighborhood Events
 BEGIN:VEVENT
-UID:0aa4aae9-688b-4711-bf6a-b4ad4d1d12e3
+UID:29404dc7-d241-47f8-b85f-b828b7d38cc9
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261202T233000Z
 DTEND:20261203T003000Z
 SUMMARY:Florida Conversations: Backroads and Beyond
@@ -52,9 +52,9 @@ DESCRIPTION:Theres more to Florida than beaches\, theme parks and intersta
 URL;VALUE=URI:https://www.tampa.gov/node/197706
 END:VEVENT
 BEGIN:VEVENT
-UID:504cd8a4-eae2-425b-bb88-47796af96a0f
+UID:2873fefc-40f0-438a-98b8-092b2c3a4ca5
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:Rock the Park
@@ -73,9 +73,9 @@ DESCRIPTION:Rock the Park is a FREE monthly music series showcasing musica
 URL;VALUE=URI:https://www.tampa.gov/node/179871
 END:VEVENT
 BEGIN:VEVENT
-UID:76dc9258-aef7-496e-bfe7-552ddebd9a71
+UID:a3754383-c104-4fc4-a5b7-17e3fa346e78
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261203T230000Z
 DTEND:20261204T020000Z
 SUMMARY:Remix: David Hockney Holiday Cards
@@ -92,9 +92,9 @@ DESCRIPTION:Thursday\, Dec 3  6:009:00 PM Ages 18  Beginner Level Remix is
 URL;VALUE=URI:https://www.tampa.gov/node/193681
 END:VEVENT
 BEGIN:VEVENT
-UID:b77ff91e-4252-4682-be50-b073909d3eea
+UID:fc907330-1046-4beb-a87f-9a5ae120a564
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261204T230000Z
 DTEND:20261205T020000Z
 SUMMARY:Game Night at Kodawari: Saturday Night Social
@@ -109,41 +109,9 @@ DESCRIPTION:Put the phone down and pick up a hand. Cards\, tiles\, word ga
 URL;VALUE=URI:https://www.tampa.gov/node/198491
 END:VEVENT
 BEGIN:VEVENT
-UID:a3fc04fe-e452-4acd-9d23-1d06fdcec2c5
+UID:1a7c72d9-9c35-48cf-b4a9-94c34f46a9c3
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20261206T010000Z
-DTEND:20261206T023000Z
-SUMMARY:South Tampa Comedy: Live Stand-Up on Davis Island
-LOCATION:214 East Davis Boulevard Tampa \, FL 33606 United States
-DESCRIPTION:South Tampa Comedy brings live stand-up to DI Coffee Bar on Da
- vis Island. Headliner Jacoby Bruton\, a Tampa comic who tours nationally\,
-  plus some of Tampa Bays best local comics. Coffee\, beer and wine at the 
- bar. 18. Doors 7:30\, show 8 PM. \n\nPermalink: https://www.tampa.gov/node
- /198461
-URL;VALUE=URI:https://www.tampa.gov/node/198461
-END:VEVENT
-BEGIN:VEVENT
-UID:dae4aebd-e73d-41c4-94f8-5710aec71f84
-SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20261206T000000Z
-DTEND:20261206T033000Z
-SUMMARY:Hearts of Valor Incs Annual Black Tie Gala: A Louisiana Creole Aff
- air
-LOCATION:2901 Bayshore Blvd Tampa \, FL 33629 United States
-DESCRIPTION:Join Us for an Unforgettable Night of Impact and Elegance! You
- re invited to Hearts of Valor Inc.s 4th Annual Black Tie Gala  an evening 
- where compassion meets celebration. Step into a world of glamour\, gourmet
-  dining\, live entertainment\, and exclusive silent auction experiences\, 
- all while championing the fight against cardiovascular disease \n\nPermali
- nk: https://www.tampa.gov/node/196476
-URL;VALUE=URI:https://www.tampa.gov/node/196476
-END:VEVENT
-BEGIN:VEVENT
-UID:f8eab0f5-3a79-4c17-b793-c01c9e74e767
-SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Mary van der Aa Holiday Pop-Up at Gesner Estate Jewelry
@@ -163,9 +131,41 @@ DESCRIPTION:Gesner Estate Jewelry\, Tampas family-owned antique and estate
 URL;VALUE=URI:https://www.tampa.gov/node/198501
 END:VEVENT
 BEGIN:VEVENT
-UID:f1095f61-eca4-4501-9bdd-d7067b361a90
+UID:b7bb4d22-3ba9-40b9-89d6-bbf7beec72c0
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261206T010000Z
+DTEND:20261206T023000Z
+SUMMARY:South Tampa Comedy: Live Stand-Up on Davis Island
+LOCATION:214 East Davis Boulevard Tampa \, FL 33606 United States
+DESCRIPTION:South Tampa Comedy brings live stand-up to DI Coffee Bar on Da
+ vis Island. Headliner Jacoby Bruton\, a Tampa comic who tours nationally\,
+  plus some of Tampa Bays best local comics. Coffee\, beer and wine at the 
+ bar. 18. Doors 7:30\, show 8 PM. \n\nPermalink: https://www.tampa.gov/node
+ /198461
+URL;VALUE=URI:https://www.tampa.gov/node/198461
+END:VEVENT
+BEGIN:VEVENT
+UID:6976d6bc-65cc-4046-b794-b20d48562e19
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20261206T000000Z
+DTEND:20261206T033000Z
+SUMMARY:Hearts of Valor Incs Annual Black Tie Gala: A Louisiana Creole Aff
+ air
+LOCATION:2901 Bayshore Blvd Tampa \, FL 33629 United States
+DESCRIPTION:Join Us for an Unforgettable Night of Impact and Elegance! You
+ re invited to Hearts of Valor Inc.s 4th Annual Black Tie Gala  an evening 
+ where compassion meets celebration. Step into a world of glamour\, gourmet
+  dining\, live entertainment\, and exclusive silent auction experiences\, 
+ all while championing the fight against cardiovascular disease \n\nPermali
+ nk: https://www.tampa.gov/node/196476
+URL;VALUE=URI:https://www.tampa.gov/node/196476
+END:VEVENT
+BEGIN:VEVENT
+UID:2a16fc94-a8d9-403f-b732-f76c35efdf0c
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261205T140000Z
 DTEND:20261205T220000Z
 SUMMARY:Brunch With The Newmans
@@ -186,9 +186,9 @@ DESCRIPTION:Tampa is welcoming cigar lovers from near and far\, and were o
 URL;VALUE=URI:https://www.tampa.gov/node/197666
 END:VEVENT
 BEGIN:VEVENT
-UID:3284ab01-0f64-4d4b-bb0b-e681856c4fa7
+UID:6afbf3b7-4093-4e9a-b894-9d0de040bc0c
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261206T133000Z
 DTEND:20261206T160000Z
 SUMMARY:Run Hard Youth 5k
@@ -206,9 +206,9 @@ DESCRIPTION:Lace up for the Run Hard Youth 5K at Gadsden Park in South Tam
 URL;VALUE=URI:https://www.tampa.gov/node/196721
 END:VEVENT
 BEGIN:VEVENT
-UID:e4e2fd28-d672-48a1-914a-5725696ba375
+UID:1549ebb4-2066-496a-a200-3b67ae6ebd5e
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261206T150000Z
 DTEND:20261206T220000Z
 SUMMARY:Pumpkin Smash the Silence Holiday Market
@@ -257,9 +257,25 @@ DESCRIPTION:THE ORGANIZATIONS BEHIND THE EVENT Two missions. One shared in
 URL;VALUE=URI:https://www.tampa.gov/node/197041
 END:VEVENT
 BEGIN:VEVENT
-UID:9961f19d-25ad-4ec8-bf10-e6688f5cea41
+UID:ae18fbaf-0bcc-4126-b6f3-38ca5ebcc025
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Holiday High Tea at Lilac
+LOCATION:500 Channelside Dr Tampa \, FL 33602 United States
+DESCRIPTION:Toast the season with refined indulgence at Lilac. The Holiday
+  High Tea begins with a complimentary flute of champagne or sparkling tea\
+ , followed by unlimited pours of exceptional Palais des Ths blends. Deligh
+ t in a curated selection of sweet and savory petit fours\, artfully arrang
+ ed on a tiered tagreeach bite a nod to the enchantment of the season. \n\n
+ Permalink: https://www.tampa.gov/node/198831
+URL;VALUE=URI:https://www.tampa.gov/node/198831
+END:VEVENT
+BEGIN:VEVENT
+UID:18c7fb1b-35b9-4b02-8fcc-65b4ca93c533
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261206T190000Z
 DTEND:20261206T200000Z
 SUMMARY:Lecture: Ptolemaic Queens
@@ -288,9 +304,9 @@ DESCRIPTION:Ptolemaic Queens: Women Power in Hellenistic Egypt The Tampa M
 URL;VALUE=URI:https://www.tampa.gov/node/194696
 END:VEVENT
 BEGIN:VEVENT
-UID:21363dbf-2288-4e6b-bd5a-a8c3a4b2fda3
+UID:c35cf413-c6b2-442d-9af6-2a9f6c281343
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261208T010000Z
 DTEND:20261208T023000Z
 SUMMARY:Formidable! AZNAVOUR - Direct from Paris\, the story of a legend
@@ -319,9 +335,9 @@ DESCRIPTION:Step into the golden world of post-war Paris and experience th
 URL;VALUE=URI:https://www.tampa.gov/node/197471
 END:VEVENT
 BEGIN:VEVENT
-UID:df283fc9-a23d-40df-bbd1-7bd1ec96406e
+UID:cfe2a15c-0955-40b4-9b10-9b4e96c803cb
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261208T210000Z
 DTEND:20261208T230000Z
 SUMMARY:Holiday Touchdown Food Giveaway
@@ -334,9 +350,9 @@ DESCRIPTION:VOA Florida is excited to announce our 2nd Annual Holiday Touc
 URL;VALUE=URI:https://www.tampa.gov/node/197886
 END:VEVENT
 BEGIN:VEVENT
-UID:76c4d13d-6620-46b1-bcdc-bb693f964b8b
+UID:9206b630-68c9-460a-807a-2db36f5b95df
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261208T230000Z
 DTEND:20261209T020000Z
 SUMMARY:A Wellthy Life: Speak Easy to Me
@@ -354,9 +370,9 @@ DESCRIPTION:An intimate speakeasy journey into designing a life rooted in
 URL;VALUE=URI:https://www.tampa.gov/node/198361
 END:VEVENT
 BEGIN:VEVENT
-UID:e20c9a07-e589-4aba-8c65-263e44b794a8
+UID:1621c9d1-b13f-43bf-b6a2-331e915e107b
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:History is a Joke: Theme Parks
@@ -385,9 +401,9 @@ DESCRIPTION:In Florida\, theme parks are serious business\, but their hist
 URL;VALUE=URI:https://www.tampa.gov/node/197721
 END:VEVENT
 BEGIN:VEVENT
-UID:3a567f1a-a694-4f69-b318-370fb36c684f
+UID:b69d1d87-7ba2-43ff-8423-bc3f17b1a2fd
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261209T213000Z
 DTEND:20261209T230000Z
 SUMMARY:Teen Digital Studio
@@ -401,9 +417,9 @@ DESCRIPTION:Select Wednesdays  4:30 PM  6:00 PM Classes Available  916\, 1
 URL;VALUE=URI:https://www.tampa.gov/node/193811
 END:VEVENT
 BEGIN:VEVENT
-UID:0701c6da-9d06-4dcc-8894-6dfb92ccb3b4
+UID:70bf5278-16fd-4517-b2b9-1a0e1c43a701
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261209T230000Z
 DTEND:20261210T010000Z
 SUMMARY:The 24K Soire
@@ -418,9 +434,9 @@ DESCRIPTION:Join us this holiday season for an evening of sparkle\, sips\,
 URL;VALUE=URI:https://www.tampa.gov/node/197931
 END:VEVENT
 BEGIN:VEVENT
-UID:34f63026-4a7f-4704-bec8-a22b1f009200
+UID:6be4db12-51b7-4cb4-82dc-89b8c6652d4d
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261211T233000Z
 DTEND:20261212T003000Z
 SUMMARY:Constructed Vision Opening Reception
@@ -435,43 +451,48 @@ DESCRIPTION:Join us for the Opening Reception of Constructed Vision. Const
 URL;VALUE=URI:https://www.tampa.gov/node/197251
 END:VEVENT
 BEGIN:VEVENT
-UID:11ffa9a6-677f-4cf8-a017-7b282e18efd2
+UID:95ba1822-7757-4e57-9dfd-9d2c519f0a92
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20261212T230000Z
-DTEND:20261213T003000Z
-SUMMARY:Constructed Vision Opening Reception
-LOCATION:1630 East 7th Avenue Tampa \, FL 33605 United States
-DESCRIPTION:Join us for the Opening Reception of Constructed Vision. Const
- ructed Vision brings together four artists who use photography as a starti
- ng point for experimentation\, transformation\, and expanded forms of imag
- e-making. Through collage\, sculpture\, installation\, alternative process
- es\, and physical manipulation\, the artists construct\, fragment\, and re
- imagine photographic images beyond traditional documentary approaches. \n\
- nPermalink: https://www.tampa.gov/node/195936
-URL;VALUE=URI:https://www.tampa.gov/node/195936
+DTSTAMP:20261212T000344Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:The Rock Church of God by Faith Share Care: Free Holiday Gift Give
+ away for Children 0-17
+LOCATION:4323 E Henry Avenue Tampa \, FL 33610 United States
+DESCRIPTION:Youre Invited!  Join us on Saturday\, December 12th\, from 11:
+ 00 AM to 1:00 PM for our Community Holiday Gift Giveaway! We are proud to 
+ support local families by providing free gifts for children from infancy t
+ hrough age 17 . Come be part of this special event as we work together to 
+ make the holiday season brighter for children throughout our community. Ev
+ eryone is welcome. We cant wait to celebrate with you! \n\nPermalink: http
+ s://www.tampa.gov/node/198986
+URL;VALUE=URI:https://www.tampa.gov/node/198986
 END:VEVENT
 BEGIN:VEVENT
-UID:ca39017f-b178-4bfc-91e9-310183a80064
+UID:4f396a62-287c-490a-92d1-f5af97f4b2f8
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20261212T230000Z
-DTEND:20261213T003000Z
-SUMMARY:Constructed Vision Opening Reception
-LOCATION:1630 East 7th Avenue Tampa \, FL 33605 United States
-DESCRIPTION:Join us for the Opening Reception of Constructed Vision. Const
- ructed Vision brings together four artists who use photography as a starti
- ng point for experimentation\, transformation\, and expanded forms of imag
- e-making. Through collage\, sculpture\, installation\, alternative process
- es\, and physical manipulation\, the artists construct\, fragment\, and re
- imagine photographic images beyond traditional documentary approaches. \n\
- nPermalink: https://www.tampa.gov/node/195891
-URL;VALUE=URI:https://www.tampa.gov/node/195891
+DTSTAMP:20261212T000344Z
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Teens039\\\; Turf: Stress Less
+LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Come in for an afternoon to conquer your stress and find your 
+ inner calm! Destress from exam season and get an opportunity to make stres
+ s toys\, explore the galleries\, and enjoy free snacks and drinks! Teens T
+ urf is the TMA Youth Councils bi-monthly program for the 2026-2027 school 
+ year that welcomes teens to the Tampa Museum of Art on a regular basis for
+  fun\, safe\, and creative experiences. Teens can create their own art\, c
+ ollaborate with like-minded peers\, and experience the art on view\, all i
+ n a low-pressure\, no-cost environment. Any middle or high school aged stu
+ dent is welcome to attend! All Teens Turf events are FREE and include mate
+ rials\, gallery admission\, and refreshments. \n\nPermalink: https://www.t
+ ampa.gov/node/198311
+URL;VALUE=URI:https://www.tampa.gov/node/198311
 END:VEVENT
 BEGIN:VEVENT
-UID:ba7cf360-a9f5-4ee7-8bc1-cfdd3a158390
+UID:b72147d7-a3da-4b19-a5cf-ea95ff3c63e4
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261212T223000Z
 DTEND:20261213T010000Z
 SUMMARY:Guy Harvey: The Documentary
@@ -501,30 +522,43 @@ DESCRIPTION:A special screening of Guy Harvey: The Documentary is set to t
 URL;VALUE=URI:https://www.tampa.gov/node/199221
 END:VEVENT
 BEGIN:VEVENT
-UID:6d4cfb8b-ea4b-42f9-b4b4-245fdb8d7e65
+UID:7746fade-71fa-454b-ad7b-71a5f7961b90
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20261212T190000Z
-DTEND:20261212T220000Z
-SUMMARY:Teens039\\\; Turf: Stress Less
-LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
-DESCRIPTION:Come in for an afternoon to conquer your stress and find your 
- inner calm! Destress from exam season and get an opportunity to make stres
- s toys\, explore the galleries\, and enjoy free snacks and drinks! Teens T
- urf is the TMA Youth Councils bi-monthly program for the 2026-2027 school 
- year that welcomes teens to the Tampa Museum of Art on a regular basis for
-  fun\, safe\, and creative experiences. Teens can create their own art\, c
- ollaborate with like-minded peers\, and experience the art on view\, all i
- n a low-pressure\, no-cost environment. Any middle or high school aged stu
- dent is welcome to attend! All Teens Turf events are FREE and include mate
- rials\, gallery admission\, and refreshments. \n\nPermalink: https://www.t
- ampa.gov/node/198311
-URL;VALUE=URI:https://www.tampa.gov/node/198311
+DTSTAMP:20261212T000344Z
+DTSTART:20261212T230000Z
+DTEND:20261213T003000Z
+SUMMARY:Constructed Vision Opening Reception
+LOCATION:1630 East 7th Avenue Tampa \, FL 33605 United States
+DESCRIPTION:Join us for the Opening Reception of Constructed Vision. Const
+ ructed Vision brings together four artists who use photography as a starti
+ ng point for experimentation\, transformation\, and expanded forms of imag
+ e-making. Through collage\, sculpture\, installation\, alternative process
+ es\, and physical manipulation\, the artists construct\, fragment\, and re
+ imagine photographic images beyond traditional documentary approaches. \n\
+ nPermalink: https://www.tampa.gov/node/195891
+URL;VALUE=URI:https://www.tampa.gov/node/195891
 END:VEVENT
 BEGIN:VEVENT
-UID:91130b5b-fa25-4a97-b02f-ec8b1faa8183
+UID:28c20302-2ef5-40c5-aa9f-57d880ebdb15
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261212T230000Z
+DTEND:20261213T003000Z
+SUMMARY:Constructed Vision Opening Reception
+LOCATION:1630 East 7th Avenue Tampa \, FL 33605 United States
+DESCRIPTION:Join us for the Opening Reception of Constructed Vision. Const
+ ructed Vision brings together four artists who use photography as a starti
+ ng point for experimentation\, transformation\, and expanded forms of imag
+ e-making. Through collage\, sculpture\, installation\, alternative process
+ es\, and physical manipulation\, the artists construct\, fragment\, and re
+ imagine photographic images beyond traditional documentary approaches. \n\
+ nPermalink: https://www.tampa.gov/node/195936
+URL;VALUE=URI:https://www.tampa.gov/node/195936
+END:VEVENT
+BEGIN:VEVENT
+UID:cc004a4c-c8df-4cf7-bff4-d7ece8fb4e53
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261212T150000Z
 DTEND:20261212T163000Z
 SUMMARY:Downtown Tampa Walking Tour
@@ -554,9 +588,9 @@ DESCRIPTION:Explore downtown Tampa with T.J. Chaltry\, a History Center-tr
 URL;VALUE=URI:https://www.tampa.gov/node/197701
 END:VEVENT
 BEGIN:VEVENT
-UID:ac803631-982a-4623-b4f7-841ee4f4c748
+UID:ce87df0d-c616-44f4-bdae-4c9166370afd
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:The Rock Church of God by Faith Share Care: Free Holiday Gift Give
@@ -571,9 +605,9 @@ DESCRIPTION:Youre Invited!  Join us on Saturday\, December 12th\, from 11:
 URL;VALUE=URI:https://www.tampa.gov/node/198786
 END:VEVENT
 BEGIN:VEVENT
-UID:c0d7a134-e0f3-48e0-9694-9c15ebad513a
+UID:74f3243e-ea7e-44b7-a900-22a7eab32190
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261213T150000Z
 DTEND:20261213T190000Z
 SUMMARY:Toys for Tots at Midtown Tampa
@@ -588,9 +622,9 @@ DESCRIPTION:Celebrate the holiday season while giving back to the communit
 URL;VALUE=URI:https://www.tampa.gov/node/198836
 END:VEVENT
 BEGIN:VEVENT
-UID:fdecb1a0-f9fd-4038-854a-20c33a13eba5
+UID:d2a45908-2d7f-40f1-a563-70aad510b2fd
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:Childrens Board Free Family Day: Seasons Givings
@@ -605,9 +639,9 @@ DESCRIPTION:Its the Season of Giving at the Tampa Museum of Art. Well take
 URL;VALUE=URI:https://www.tampa.gov/node/198046
 END:VEVENT
 BEGIN:VEVENT
-UID:1a597d2b-1380-4afe-9437-1b811ef2d16e
+UID:a9e7497f-535d-47b4-b762-724731caf74d
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261213T170000Z
 DTEND:20261213T230000Z
 SUMMARY:Jingle Bell Bazaar at Ybor
@@ -620,9 +654,9 @@ DESCRIPTION:Holiday magic is coming to Ybor! Join the 8th Annual Jingle Be
 URL;VALUE=URI:https://www.tampa.gov/node/198806
 END:VEVENT
 BEGIN:VEVENT
-UID:71c3d179-aa86-4d05-93e6-5a43249e10fe
+UID:8f150a47-ed79-4d0f-8a34-17e81ff97f13
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261214T203000Z
 DTEND:20261214T223000Z
 SUMMARY:First-time Homebuyer Seminar
@@ -640,9 +674,24 @@ DESCRIPTION:Thinking about buying your first home but feeling overwhelmed?
 URL;VALUE=URI:https://www.tampa.gov/node/198441
 END:VEVENT
 BEGIN:VEVENT
-UID:45180f35-76bc-438c-986b-5a07152d6210
+UID:b9b67725-de7e-4ea6-911e-e38d421249f0
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261215T143000Z
+DTEND:20261215T213000Z
+SUMMARY:The Rearview The Roadmap
+LOCATION:601 S. Harbour Island Blvd Tampa \, FL 33602 United States
+DESCRIPTION:A one-day growth event for women business owners. Look back at
+  what actually worked in 2026 and turn it into a realistic plan to grow in
+  2027\, with expert workshops in legal\, sales\, offers\, finance and prod
+ uct roadmapping. Limited to 50 seats. Tickets and details: events.yourbusi
+ nessblueprint.biz \n\nPermalink: https://www.tampa.gov/node/199041
+URL;VALUE=URI:https://www.tampa.gov/node/199041
+END:VEVENT
+BEGIN:VEVENT
+UID:1a01c635-6b73-458d-841a-0b6a6b510a31
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261215T220000Z
 DTEND:20261216T010000Z
 SUMMARY:Inside Look and Art Talk by Margaret A. Miller
@@ -658,9 +707,31 @@ DESCRIPTION:The Founders and Members of the Tampa Museum of Arts Avant Gar
 URL;VALUE=URI:https://www.tampa.gov/node/198771
 END:VEVENT
 BEGIN:VEVENT
-UID:e3b8fb54-b8f1-46cf-ad22-502a9e6c2e74
+UID:fb1e47de-e87e-49dc-a883-af3a80ad5c6e
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261215T233000Z
+DTEND:20261216T033000Z
+SUMMARY:FREE HUD Approved virtual Homebuyer workshop
+LOCATION:virtual Tampa \, FL 33611 United States
+DESCRIPTION:Lets start 2027 one step closer to owning a home. You asked fo
+ r one more class\, and we heard you! Get a head start this December with R
+ .E.A.C.H.s FREE\, HUD-approved Virtual Homebuyer Workshop. December 15 17 
+ at 6:30 p.m. ET Join from home both evenings and earn your homebuyer educa
+ tion certificate\, valid for two years for the City of Tampa program. Lear
+ n how to prepare your credit\, get mortgage-ready\, and explore up to 100\
+ ,000 in down payment assistance. Program guidelines and funding availabili
+ ty apply. Save your spot register at reach4housing.org (http:reach4housing
+ .org?fbclidIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE3NTl4Mm9wb2xrajhWaEFqc3J0YwZhc
+ HBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH-53mcHF558cj7VEk6mYGlihzF-y9o9i8Kac47R-9pz
+ z_ZH0GoZ47a-pragy_aem_YoyljuaIn5MoUtE5jbE0uQ) or scan QR Code. Questions? 
+ Call 855-487-3224. \n\nPermalink: https://www.tampa.gov/node/198956
+URL;VALUE=URI:https://www.tampa.gov/node/198956
+END:VEVENT
+BEGIN:VEVENT
+UID:24b25003-1b87-4639-ab3e-c6e674fc6c3d
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261217T000000Z
 DTEND:20261217T013000Z
 SUMMARY:Holiday Movie Magic Concert
@@ -672,9 +743,9 @@ DESCRIPTION:Tampa Community Band Presents: Holiday Movie Magic! Enjoy song
 URL;VALUE=URI:https://www.tampa.gov/node/198106
 END:VEVENT
 BEGIN:VEVENT
-UID:e1cff138-66c6-4ba8-8822-bc83fc799356
+UID:cff80dad-fa67-4004-9964-7d8027009249
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
 SUMMARY:Powerstories Theatre presents Raising Twelve on a Nickel and a Pra
@@ -701,9 +772,9 @@ DESCRIPTION:Powerstories holiday tradition\, Raising Twelve on a Nickel an
 URL;VALUE=URI:https://www.tampa.gov/node/197146
 END:VEVENT
 BEGIN:VEVENT
-UID:7ba03da2-3e68-4cfc-b253-8e78785f1e8f
+UID:71b63ea7-fa6c-496d-9efd-bb2071f62e3a
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261216T160000Z
 DTEND:20261216T173000Z
 SUMMARY:Tampa Lung Cancer Survivors: Have a Holiday Luncheon on LiveLung!
@@ -727,9 +798,9 @@ DESCRIPTION:The LiveLung Tampa chapter is a community for anyone impacted
 URL;VALUE=URI:https://www.tampa.gov/node/198181
 END:VEVENT
 BEGIN:VEVENT
-UID:e71bee22-6cd7-4617-b8d3-829291f51e98
+UID:eda07805-3cd5-4b01-8501-b29c0d2f367d
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261216T160000Z
 DTEND:20261216T173000Z
 SUMMARY:Holiday Party for Charlotte Lung Cancer Survivors
@@ -752,9 +823,9 @@ DESCRIPTION:The LiveLung Tampa chapter is a community for anyone impacted
 URL;VALUE=URI:https://www.tampa.gov/node/198121
 END:VEVENT
 BEGIN:VEVENT
-UID:522aac1b-34b7-48c4-b260-4fdb10ee816b
+UID:13e752ef-a140-4535-b356-fe41f5c52076
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261216T143000Z
 DTEND:20261216T153000Z
 SUMMARY:Growing Creatively: Early Learner Gallery Art Experience
@@ -777,9 +848,9 @@ DESCRIPTION:Select Wednesdays  9:30-10:30 AM Classes Available  923\, 1021
 URL;VALUE=URI:https://www.tampa.gov/node/193626
 END:VEVENT
 BEGIN:VEVENT
-UID:518cab34-0319-43cf-af0e-36bf5164e9ba
+UID:6e1c2f81-2e8c-4ffc-b1d7-0c2753df396d
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261216T143000Z
 DTEND:20261216T153000Z
 SUMMARY:Growing Creatively: Early Learner Gallery Art Experience
@@ -801,9 +872,9 @@ DESCRIPTION:Select Wednesdays  9:30-10:30 AM Classes Available  923\, 1021
 URL;VALUE=URI:https://www.tampa.gov/node/193581
 END:VEVENT
 BEGIN:VEVENT
-UID:930c335c-7354-4676-9dd1-dccffe0efd05
+UID:614370ae-682c-4bec-b9cd-8c13b9691c7c
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261217T153000Z
 DTEND:20261217T163000Z
 SUMMARY:Book Club: Tampa Theatre: A Century of Stories by Andrew T. Huse
@@ -822,9 +893,31 @@ DESCRIPTION:Join our latest History Center Book Club on Thursday\, Decembe
 URL;VALUE=URI:https://www.tampa.gov/node/196231
 END:VEVENT
 BEGIN:VEVENT
-UID:2f56b74d-06db-473a-958d-eb1c0daa877d
+UID:9666453f-85a9-4aa8-9d2e-36fa665fc50e
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261217T233000Z
+DTEND:20261218T033000Z
+SUMMARY:FREE HUD Approved virtual Homebuyer workshop
+LOCATION:Virtual Tampa \, FL 33611 United States
+DESCRIPTION:Lets start 2027 one step closer to owning a home. You asked fo
+ r one more class\, and we heard you! Get a head start this December with R
+ .E.A.C.H.s FREE\, HUD-approved Virtual Homebuyer Workshop. December 15 17 
+ at 6:30 p.m. ET Join from home both evenings and earn your homebuyer educa
+ tion certificate\, valid for two years for the City of Tampa Program. Lear
+ n how to prepare your credit\, get mortgage-ready\, and explore up to 100\
+ ,000 in down payment assistance. Program guidelines and funding availabili
+ ty apply. Save your spot register at reach4housing.org (http:reach4housing
+ .org?fbclidIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE3NTl4Mm9wb2xrajhWaEFqc3J0YwZhc
+ HBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH-53mcHF558cj7VEk6mYGlihzF-y9o9i8Kac47R-9pz
+ z_ZH0GoZ47a-pragy_aem_YoyljuaIn5MoUtE5jbE0uQ) or scan QR Code. Questions? 
+ Call 855-487-3224. \n\nPermalink: https://www.tampa.gov/node/198961
+URL;VALUE=URI:https://www.tampa.gov/node/198961
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7bd27e-9c1e-4eda-9a13-6a5d5df4b1a5
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20261219T231500Z
 DTEND:20261220T010000Z
 SUMMARY:Holiday Lighted Boat Parade
@@ -838,9 +931,9 @@ DESCRIPTION:Tampas largest lighted boat parade will take place on Saturday
 URL;VALUE=URI:https://www.tampa.gov/node/198021
 END:VEVENT
 BEGIN:VEVENT
-UID:9ff81fe5-0ca0-4b92-812f-7e8fb575c1bc
+UID:3e131a60-aa7d-4ca6-8273-91ceb46817b6
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
 SUMMARY:The Springs Market  Christmas Edition
@@ -858,9 +951,9 @@ DESCRIPTION:The Springs Market  Christmas Edition. A monthly riverfront fa
 URL;VALUE=URI:https://www.tampa.gov/node/198236
 END:VEVENT
 BEGIN:VEVENT
-UID:3c4dd07d-40d9-415a-aca2-b8cc6caff2d1
+UID:03145590-ebf8-459d-8326-8b1a4fee6396
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261219T150000Z
 DTEND:20261219T190000Z
 SUMMARY:Merry Midtown Market
@@ -874,9 +967,9 @@ DESCRIPTION:Get into the holiday spirit at Midtown Tampa! Shop for unique
 URL;VALUE=URI:https://www.tampa.gov/node/198841
 END:VEVENT
 BEGIN:VEVENT
-UID:18b78d60-0ca5-4819-849a-e6e4622c4b6b
+UID:6053e0d5-1645-400b-a180-d481e8732537
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261219T150000Z
 DTEND:20261219T163000Z
 SUMMARY:Historic Central Avenue Walking Tour
@@ -906,9 +999,9 @@ DESCRIPTION:Explore Tampas historic Central Avenue district with Fred Hear
 URL;VALUE=URI:https://www.tampa.gov/node/196221
 END:VEVENT
 BEGIN:VEVENT
-UID:cf5e9a56-4281-4cf8-97c3-db60c6ba0abf
+UID:e6920a19-1a5b-4085-aa66-cac30785547e
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261220T170100Z
 DTEND:20261220T220000Z
 SUMMARY:Tampa Bay Punk Rock Flea Market: XMAS Edition
@@ -924,9 +1017,9 @@ DESCRIPTION:Tampa Bay Punk Rock Flea Market: XMAS Edition is bringing toge
 URL;VALUE=URI:https://www.tampa.gov/node/198231
 END:VEVENT
 BEGIN:VEVENT
-UID:92aea0a4-8814-404a-8b90-f73e347bdd05
+UID:f228df05-2c20-455c-8e03-6d18d8a8ef79
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -945,9 +1038,9 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198131
 END:VEVENT
 BEGIN:VEVENT
-UID:717d8099-e809-4c36-8f3c-a1409a342367
+UID:e1710192-5fae-44a1-a620-c3bbeedb819f
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261224T000000Z
 DTEND:20261224T020000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -966,9 +1059,9 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198136
 END:VEVENT
 BEGIN:VEVENT
-UID:7e4c3a98-5cbf-42e0-9a3d-bf6142bca810
+UID:19565693-4767-4705-8d04-c10fa9978a3e
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261224T180000Z
 DTEND:20261224T200000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -987,9 +1080,9 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198141
 END:VEVENT
 BEGIN:VEVENT
-UID:3aa7f25e-fe70-4065-beee-f08aa3b62836
+UID:5547003c-3c27-4c81-b872-df2ce400ea3c
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -1008,9 +1101,9 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198151
 END:VEVENT
 BEGIN:VEVENT
-UID:946e625f-8468-49bc-a474-10ddb5b84825
+UID:77b4c9d1-18bd-4e05-a827-31ec27b0f75c
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -1029,9 +1122,9 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198146
 END:VEVENT
 BEGIN:VEVENT
-UID:d3143eff-7657-4504-9daa-c41aee1efc66
+UID:74e0f6cb-4cb5-4b8c-95f7-3893ef9976e9
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Slavas Snowshow Makes Its Tampa Premiere at the Straz Center\, Dec
@@ -1050,9 +1143,26 @@ DESCRIPTION:Boasting over 20 international awards and noted as an inspirat
 URL;VALUE=URI:https://www.tampa.gov/node/198156
 END:VEVENT
 BEGIN:VEVENT
-UID:ca487e3a-bcdb-4553-b3a9-c41772ad9eb4
+UID:454ffe80-f7f0-4be2-875c-1ea827d12e21
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20261231T150000Z
+DTEND:20261231T190000Z
+SUMMARY:Noon Years Eve
+LOCATION:220 West 7th Avenue Tampa \, FL 33602 United States
+DESCRIPTION:Ring in 2027 at noon at Armature Works! Noon Years Eve is a fr
+ ee\, family-friendly New Years Eve celebration in Tampa Heights. Enjoy fai
+ r rides (including a cyclone swing and rock climbing)\, face painting\, fa
+ ir food and a kids Bounce Zone\, all leading up to a powder fireworks coun
+ tdown at 12pm. Its an easy\, kid-friendly way for families across Tampa Ba
+ y to celebrate New Years Eve. \n\nPermalink: https://www.tampa.gov/node/19
+ 9046
+URL;VALUE=URI:https://www.tampa.gov/node/199046
+END:VEVENT
+BEGIN:VEVENT
+UID:7b3c63bd-ed0a-4a15-88cc-5940f97de490
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270107T223000Z
 DTEND:20270108T000000Z
 SUMMARY:The Soldiers Lens 2027 Healing Forces Panel
@@ -1072,9 +1182,46 @@ DESCRIPTION:The Soldiers Lens 2027 Healing Forces Panel explores how creat
 URL;VALUE=URI:https://www.tampa.gov/node/198351
 END:VEVENT
 BEGIN:VEVENT
-UID:79e8ddd9-f269-43d3-9115-f7e56ae23817
+UID:ab17c6b6-41c4-46ac-a913-f783f1d9a88c
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:Gallery Sketches: Digital Drawing with Hockney
+LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Take inspiration from David Hockneys playful approach to art a
+ nd create iPad drawings of your own! Each class explores a different aspec
+ t of Hockneys work and uses it as a starting point for creative experiment
+ ation. Students will learn digital drawing techniques using Brushes Redux\
+ , Hockneys preferred drawing app\, or Procreate\, one of todays most popul
+ ar digital art programs. Each session focuses on a different subject\, inc
+ luding portraits\, landscapes\, and still lifes\, allowing students to cho
+ ose the themes that interest them most. Open to ages 13 and up\, this mult
+ igenerational class brings teens and adults together to learn\, experiment
+ \, and create in a supportive studio environment. \n\nPermalink: https://w
+ ww.tampa.gov/node/198821
+URL;VALUE=URI:https://www.tampa.gov/node/198821
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9aa1a3-3fe6-4a96-a2e7-da691c61146f
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270109T160000Z
+DTEND:20270109T200000Z
+SUMMARY:Healthy Family Fair
+LOCATION:1701 N Highland Ave Tampa \, FL 33602 United States
+DESCRIPTION:: Health Screenings Free Vision Screening Glasses for school a
+ ge kids Free Books Free Inflatable Obstacle Course and Bouncers Free Face 
+ Painter Free Balloon Artist Food Trucks Wellness Resources Safety Informat
+ ion Swag from our Sponsors Live Entertainment Dog Park Playground and MORE
+ ! For Vendor or Exhibitor inquires please email steffanytampabaymomsgroup.
+ com \n\nPermalink: https://www.tampa.gov/node/198001
+URL;VALUE=URI:https://www.tampa.gov/node/198001
+END:VEVENT
+BEGIN:VEVENT
+UID:f2598e93-243f-4cb9-bcc9-c979b9c401b2
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270109T180000Z
 DTEND:20270109T220000Z
 SUMMARY:2027 Tampa Oyster Fest
@@ -1097,46 +1244,50 @@ DESCRIPTION:Tampa Oyster Fest is the community event Tampa Bay looks forwa
 URL;VALUE=URI:https://www.tampa.gov/node/196171
 END:VEVENT
 BEGIN:VEVENT
-UID:4a169173-e7ad-498e-b69b-38a24b82f9ce
+UID:fba32850-c164-4786-9b25-0f244ca68f61
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20270109T150000Z
-DTEND:20270109T170000Z
-SUMMARY:Gallery Sketches: Digital Drawing with Hockney
-LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
-DESCRIPTION:Take inspiration from David Hockneys playful approach to art a
- nd create iPad drawings of your own! Each class explores a different aspec
- t of Hockneys work and uses it as a starting point for creative experiment
- ation. Students will learn digital drawing techniques using Brushes Redux\
- , Hockneys preferred drawing app\, or Procreate\, one of todays most popul
- ar digital art programs. Each session focuses on a different subject\, inc
- luding portraits\, landscapes\, and still lifes\, allowing students to cho
- ose the themes that interest them most. Open to ages 13 and up\, this mult
- igenerational class brings teens and adults together to learn\, experiment
- \, and create in a supportive studio environment. \n\nPermalink: https://w
- ww.tampa.gov/node/198821
-URL;VALUE=URI:https://www.tampa.gov/node/198821
+DTSTAMP:20261212T000344Z
+DTSTART:20270109T183000Z
+DTEND:20270109T213000Z
+SUMMARY:Studio55 Ceramics Continued Study
+LOCATION:120 West Gasparilla Plaza\, Tampa\, FL 33602\, USA 120 West Gaspa
+ rilla Plaza\, Tampa\, FL 33602\, USA Tampa \, FL 33602 United States
+DESCRIPTION:Studio 55  Ceramics Continued Study is a space for students ag
+ es 55 to enhance their learning experience with instructor assistance and 
+ guiding knowledge. Sign up for a single class to continue working and add 
+ the finishing touches on projects youve started in one of our other classe
+ s. Sign up for multiple classes to choose your own adventure in hand-build
+ ing or wheel thrown ceramics. Work with your instructor to plan out your p
+ rojects and make them a reality. Some experience with clay is recommended.
+  Firing costs\, essential tools\, and glazes included. Clay available for 
+ purchase separately in studio. (repeating Saturdays until 42427) \n\nPerma
+ link: https://www.tampa.gov/node/199016
+URL;VALUE=URI:https://www.tampa.gov/node/199016
 END:VEVENT
 BEGIN:VEVENT
-UID:dd26eb31-e0c6-4f30-b549-9950709978b1
+UID:bb05014d-a657-4bba-ac6b-01d83dea7d91
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
-DTSTART:20270109T160000Z
-DTEND:20270109T200000Z
-SUMMARY:Healthy Family Fair
-LOCATION:1701 N Highland Ave Tampa \, FL 33602 United States
-DESCRIPTION:: Health Screenings Free Vision Screening Glasses for school a
- ge kids Free Books Free Inflatable Obstacle Course and Bouncers Free Face 
- Painter Free Balloon Artist Food Trucks Wellness Resources Safety Informat
- ion Swag from our Sponsors Live Entertainment Dog Park Playground and MORE
- ! For Vendor or Exhibitor inquires please email steffanytampabaymomsgroup.
- com \n\nPermalink: https://www.tampa.gov/node/198001
-URL;VALUE=URI:https://www.tampa.gov/node/198001
+DTSTAMP:20261212T000344Z
+DTSTART:20270110T150000Z
+DTEND:20270110T180000Z
+SUMMARY:Ceramics Continued Study
+LOCATION:120 West Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Ceramics Continued Study is a space for students to enhance th
+ eir learning experience with instructor assistance and guiding knowledge. 
+ Sign up for a single class to continue working and add the finishing touch
+ es on projects youve started in one of our other classes. Sign up for mult
+ iple classes to choose your own adventure in hand-building or wheel thrown
+  ceramics. Work with your instructor to plan out your projects and make th
+ em a reality. Some experience with clay is recommended. Ages 16 Firing cos
+ ts\, essential tools\, and glazes included. Clay available for purchase se
+ parately in studio. Repeating weekly on Sundays until 41827 \n\nPermalink:
+  https://www.tampa.gov/node/199116
+URL;VALUE=URI:https://www.tampa.gov/node/199116
 END:VEVENT
 BEGIN:VEVENT
-UID:26d548d8-2654-40e8-adb6-f03fe20f4c35
+UID:d0dab931-00aa-449f-97ee-399c574a7e1f
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270111T233000Z
 DTEND:20270112T010000Z
 SUMMARY:Let039\\\;s Talk\, District 5 Town Hall Meeting
@@ -1147,9 +1298,29 @@ DESCRIPTION:Join Councilwoman Naya Young\, city staff and community partne
 URL;VALUE=URI:https://www.tampa.gov/node/198521
 END:VEVENT
 BEGIN:VEVENT
-UID:27eb3be6-616a-49f3-8fbb-bab242b7573f
+UID:557cb6f5-b7dd-4f9f-acd3-9bf93ec5d47f
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270112T150000Z
+DTEND:20270112T180000Z
+SUMMARY:Studio55 Ceramics Continued Study
+LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Studio 55  Ceramics Continued Study is a space for students ag
+ es 55 to enhance their learning experience with instructor assistance and 
+ guiding knowledge. Sign up for a single class to continue working and add 
+ the finishing touches on projects youve started in one of our other classe
+ s. Sign up for multiple classes to choose your own adventure in hand-build
+ ing or wheel thrown ceramics. Work with your instructor to plan out your p
+ rojects and make them a reality. Some experience with clay is recommended.
+  Firing costs\, essential tools\, and glazes included. Clay available for 
+ purchase separately in studio. \n\nPermalink: https://www.tampa.gov/node/1
+ 99021
+URL;VALUE=URI:https://www.tampa.gov/node/199021
+END:VEVENT
+BEGIN:VEVENT
+UID:9138d799-7163-42ae-a639-071ace2b72bd
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270117T210000Z
 DTEND:20270117T230000Z
 SUMMARY:2027 MLK Interfaith Event
@@ -1169,9 +1340,29 @@ DESCRIPTION:Join hundreds of neighbors for a stirring tribute to Dr. Marti
 URL;VALUE=URI:https://www.tampa.gov/node/197151
 END:VEVENT
 BEGIN:VEVENT
-UID:98176e2b-3c9b-456e-ac18-cc6ace4702c8
+UID:543990c4-e381-4f39-9350-a12101a7724a
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270118T160000Z
+DTEND:20270118T190000Z
+SUMMARY:City of Tampa Dr. Martin Luther\, King\, Jr.\, Parade
+LOCATION:Nebraska Avenue and 15th Street Tampa \, FL 33610 United States
+DESCRIPTION:Led by the Grand Marshal\, on Monday\, January 18\, 2027\, the
+  Foundation will commemorate Dr. Kings birthday with one of Tampas most an
+ ticipated annual celebrations\, the 37th annual City of Tampa MLK Parade. 
+ More than 100 entries including marching bands\, floats\, motorcycles\, ho
+ rses\, dance groups\, cars and walking groups will entertain those who lin
+ e the parade route. The caravan will wind through the streets of East Tamp
+ a\, tossing colorful beads and candy to the thousands of children and fami
+ lies along the path. The new staging area will begin at Nebraska Avenue an
+ d 15th Street. The new parade route will start at MLK Blvd. and 15th St\, 
+ and end at MLK and 34th. \n\nPermalink: https://www.tampa.gov/node/199236
+URL;VALUE=URI:https://www.tampa.gov/node/199236
+END:VEVENT
+BEGIN:VEVENT
+UID:1e468ce1-48e3-4dc1-aadd-40bddc5c6da2
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270119T230000Z
 DTEND:20270120T020000Z
 SUMMARY:Figure Drawing Study
@@ -1186,9 +1377,9 @@ DESCRIPTION:Work in your drawing and painting media of choice or explore n
 URL;VALUE=URI:https://www.tampa.gov/node/198856
 END:VEVENT
 BEGIN:VEVENT
-UID:4d1665f2-fd73-40a3-82b5-e8a2c1cd886b
+UID:0e5d2b62-a09b-440b-9ab8-ed8193e4a662
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270121T153000Z
 DTEND:20270121T163000Z
 SUMMARY:Book Club: A Land Remembered by Patrick D. Smith
@@ -1207,9 +1398,9 @@ DESCRIPTION:Start the new year with the History Centers Book Club on Thurs
 URL;VALUE=URI:https://www.tampa.gov/node/196236
 END:VEVENT
 BEGIN:VEVENT
-UID:4fd46a02-526a-4d92-a5cd-093052a35438
+UID:fba56ff2-0c0d-4a65-a1e5-3c8c1959887b
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270121T233000Z
 DTEND:20270122T003000Z
 SUMMARY:Lowry Park Central Community Organization Monthly Meeting
@@ -1223,9 +1414,9 @@ DESCRIPTION:The Neighborhood Association will hold monthly meetings on the
 URL;VALUE=URI:https://www.tampa.gov/node/198221
 END:VEVENT
 BEGIN:VEVENT
-UID:d63d7e1b-f9df-4a42-97d9-b97c3e45d260
+UID:8b53952c-f0b6-4164-8520-3785a0fc7337
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270123T150000Z
 DTEND:20270123T180000Z
 SUMMARY:School Safari
@@ -1237,9 +1428,9 @@ DESCRIPTION:Skip the endless searching and meet top local schools in one l
 URL;VALUE=URI:https://www.tampa.gov/node/195081
 END:VEVENT
 BEGIN:VEVENT
-UID:1784567b-7247-47e2-ac36-b9afb3ce8cc6
+UID:403ec380-6bcd-42e8-b481-176474c2e2fb
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270125T220000Z
 DTEND:20270126T020000Z
 SUMMARY:Tampa Tastings
@@ -1296,9 +1487,74 @@ DESCRIPTION:WHOS READY FOR A WHOLE NEW WAY TO EXPERIENCE TAMPAS FOOD SCENE
 URL;VALUE=URI:https://www.tampa.gov/node/196836
 END:VEVENT
 BEGIN:VEVENT
-UID:20ef582c-e4ea-467d-b088-b0dd68524e58
+UID:78b29bb8-372b-448c-acdd-0ba0575db090
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270128T225900Z
+DTEND:20270129T015900Z
+SUMMARY:Remix: David Hockney: Perspectives Should Be Reversed
+LOCATION:120 West Gasparilla Plaza\, Tampa\, FL 33602\, USA Tampa \, FL 33
+ 602 United States
+DESCRIPTION:Remix is a series of make-and-take art workshops for adults in
+ spired by the Museums current exhibitions with a new project every month. 
+ This months project will be inspired by our David Hockney: Perspective Sho
+ uld Be Reversed Exhibition (https:tampamuseum.orgdavid-hockneyperspective-
+ should-be-reversed). Learn the basics of paper pulp painting and material 
+ preparation. Create your own paper pulp paintings inspired by David Hockne
+ ys Gregory in the Pool (Paper Pool 4)\, from his paper pool series. Pigmen
+ ted paper pulps will be pre-made and ready to use. Session will include a 
+ brief demonstration on how paper pulp was prepared. Participants are welco
+ me to bring a reference image they may want to try to replicate in their p
+ ainting if they like but it is not necessary. The paper pulp paintings wil
+ l need to dry for several hours please account for returning to pick up yo
+ ur paper creations 2 days later. Workshops are designed to be enjoyed by p
+ articipants of any skill level\, and all materials are provided. Ages 18 a
+ ll skill levels \n\nPermalink: https://www.tampa.gov/node/198916
+URL;VALUE=URI:https://www.tampa.gov/node/198916
+END:VEVENT
+BEGIN:VEVENT
+UID:23375284-aaf6-4f90-a8de-c409d7c4a5eb
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270202T230000Z
+DTEND:20270203T020000Z
+SUMMARY:Studio 55 - Saw\, Solder Shine: Jewelry
+LOCATION:10207 Fisher Ave Tampa \, FL 33619 United States
+DESCRIPTION:Discover the art of transforming metal into wearable jewelry! 
+ This hands-on class is perfect for complete beginners\, as well as anyone 
+ looking to refresh their basic metalsmithing skills. Students will become 
+ comfortable working at the jewelry bench while learning about metals\, han
+ d tools\, equipment\, studio safety\, and the fundamentals of jewelry desi
+ gn. Through demonstrations and guided projects\, youll learn essential fab
+ rication techniques including measuring\, sawing\, filing\, sanding\, text
+ uring\, stamping\, annealing\, torch soldering\, forming\, cold connection
+ s\, patination\, and finishing. Ages 55  All supplies provided This class 
+ is at the Tampa Bay Mineral and Science Club. \n\nPermalink: https://www.t
+ ampa.gov/node/199011
+URL;VALUE=URI:https://www.tampa.gov/node/199011
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5fd6e8-5125-4eb7-9c06-2e2203937961
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270203T150000Z
+DTEND:20270203T190000Z
+SUMMARY:Studio55 - The Layered Surface: Encaustic Collage
+LOCATION:120 West Gasparilla Plaza\, Tampa\, FL 33602\, USA Tampa \, FL 33
+ 602 United States
+DESCRIPTION:Come join us for this Studio 55 six-week deep dive into encaus
+ tic collage. Learn techniques to take your collage and mixed media pieces 
+ to the next level. Students will create new work in class and are welcome 
+ to bring projects from home they would like to enhance. This class takes p
+ lace over the lunch hour\, and students are encouraged to bring a brown-ba
+ g lunch to enjoy during the session. All experience levels welcome. Ages 5
+ 5 All supplies included \n\nPermalink: https://www.tampa.gov/node/198921
+URL;VALUE=URI:https://www.tampa.gov/node/198921
+END:VEVENT
+BEGIN:VEVENT
+UID:5c192e6c-4e5e-48f4-b3a8-0adeba8bca98
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270212T230000Z
 DTEND:20270213T020000Z
 SUMMARY:Valentine039\\\;s Day Dinner Concert: Celebrating Our Love for Rec
@@ -1317,9 +1573,30 @@ DESCRIPTION:An extraordinary evening of live music\, elevated dining and c
 URL;VALUE=URI:https://www.tampa.gov/node/198316
 END:VEVENT
 BEGIN:VEVENT
-UID:a3044002-2a31-4a2f-a906-7ebc68eca3ad
+UID:b557fa9c-ed0c-4a45-b1b4-08524c596ee5
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270215T140000Z
+DTEND:20270215T160000Z
+SUMMARY:Studio55 Daytime Choir
+LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:The Master Chorale of Tampa Bay invites you to join the Daytim
+ e Choir. In this eight-week\, adults 55 and older will learn to sing and h
+ ave fun with others. Each week features a choir rehearsal\, a coffee hour\
+ , and plenty of opportunities to share in music and conversation. Together
+ \, we can build a warm and welcoming community that celebrates creativity\
+ , friendship\, and the joy of singing. Whether youve sung in choirs for ye
+ ars or are discovering group singing for the first time\, MCTBs Daytime Ch
+ oir is a place to experience the joy and power of choral music! This progr
+ am will meet for seven Monday rehearsal sessions followed by a culminating
+  performance on Sunday\, April 11\, 2027. \n\nPermalink: https://www.tampa
+ .gov/node/198901
+URL;VALUE=URI:https://www.tampa.gov/node/198901
+END:VEVENT
+BEGIN:VEVENT
+UID:94a100db-ae15-4da3-83b6-a2def115aed4
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270216T230000Z
 DTEND:20270217T020000Z
 SUMMARY:Figure Drawing Study
@@ -1334,9 +1611,37 @@ DESCRIPTION:Work in your drawing and painting media of choice or explore n
 URL;VALUE=URI:https://www.tampa.gov/node/198866
 END:VEVENT
 BEGIN:VEVENT
-UID:f0288c90-d0e8-47f9-a6d3-659fa95bbbf3
+UID:1ca1c523-fdeb-48ce-98c9-e66272265834
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270218T150000Z
+DTEND:20270218T180000Z
+SUMMARY:Studio 55  Printmaking
+LOCATION:522 N Howard Ave Tampa \, FL 33606 United States
+DESCRIPTION:Explore the world of Printmaking in this beginner-friendly cou
+ rse. Ages 55  Beginner-Intermediate Level This class located at the Shanna
+  and Bryan Glazer JCC in Tampa\, FL All supplies provided. \n\nPermalink: 
+ https://www.tampa.gov/node/199026
+URL;VALUE=URI:https://www.tampa.gov/node/199026
+END:VEVENT
+BEGIN:VEVENT
+UID:87dd97cc-f357-4469-846a-9d981b7aa201
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270218T150000Z
+DTEND:20270218T180000Z
+SUMMARY:Studio 55  Printmaking
+LOCATION:522 N Howard Ave. Tampa \, FL 33606 United States
+DESCRIPTION:Explore the world of Printmaking in this beginner-friendly cou
+ rse. Ages 55  Beginner-Intermediate Level This class located at the Shanna
+  and Bryan Glazer JCC in Tampa\, FL \n\nPermalink: https://www.tampa.gov/n
+ ode/199031
+URL;VALUE=URI:https://www.tampa.gov/node/199031
+END:VEVENT
+BEGIN:VEVENT
+UID:5b1961c6-d44b-4e8f-b753-9eb59cc56d2f
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270218T213000Z
 DTEND:20270218T230000Z
 SUMMARY:CodeArt039\\\;s Creative Coding
@@ -1350,9 +1655,50 @@ DESCRIPTION:CodeArts Creative Coding course provides an intro to computer
 URL;VALUE=URI:https://www.tampa.gov/node/198851
 END:VEVENT
 BEGIN:VEVENT
-UID:01eb17ea-9fad-48ed-a5fe-f564ac4593c9
+UID:4612701c-1cb5-4510-a07d-6e0fb9e27cc2
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270225T230000Z
+DTEND:20270226T020000Z
+SUMMARY:Remix: Life and Death in the Ancient World
+LOCATION:120 West Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Remix is a series of make-and-take art workshops for adults in
+ spired by the Museums current exhibitions with a new project every month. 
+ This months project will be inspired by our Life Death in the Ancient Worl
+ d (https:tampamuseum.orglife-death-in-the-ancient-world) exhibition. Focus
+ ing on mosaic making inspired by the artwork Ganymedes and the Eagle on di
+ splay now. Mosaic subject matter is open ended\\\; attendees are welcome t
+ o bring a reference image or drawing to work from. Maximum design size is 
+ 6x6. Workshops are designed to be enjoyed by participants of any skill lev
+ el\, and all materials are provided. Ages 18 all skill levels \n\nPermalin
+ k: https://www.tampa.gov/node/198966
+URL;VALUE=URI:https://www.tampa.gov/node/198966
+END:VEVENT
+BEGIN:VEVENT
+UID:f0dd93ac-b921-4b38-be6d-5128299e5047
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270225T230000Z
+DTEND:20270226T020000Z
+SUMMARY:Remix: Life Death in the Ancient World
+LOCATION:120 West Gasparilla Plaza\, Tampa\, FL 33602\, USA 120 West Gaspa
+ rilla Plaza\, Tampa\, FL 33602\, USA Tampa \, FL 33602 United States
+DESCRIPTION:Remix is a series of make-and-take art workshops for adults in
+ spired by the Museums current exhibitions with a new project every month. 
+ This months project will be inspired by our Life Death in the Ancient Worl
+ d (https:tampamuseum.orglife-death-in-the-ancient-world) exhibition. Focus
+ ing on mosaic making inspired by the artwork Ganymedes and the Eagle on di
+ splay now. Mosaic subject matter is open ended\\\; attendees are welcome t
+ o bring a reference image or drawing to work from. Maximum design size is 
+ 6x6. Workshops are designed to be enjoyed by participants of any skill lev
+ el\, and all materials are provided. Ages 18 all skill levels \n\nPermalin
+ k: https://www.tampa.gov/node/199086
+URL;VALUE=URI:https://www.tampa.gov/node/199086
+END:VEVENT
+BEGIN:VEVENT
+UID:01fcdc58-76fe-4943-8341-53de4818d25e
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270227T150000Z
 DTEND:20270227T220000Z
 SUMMARY:Tampa Fine Art Show by Hot Works
@@ -1382,9 +1728,9 @@ DESCRIPTION:Tampa Fine Art Show by Hot Works features quality juried artis
 URL;VALUE=URI:https://www.tampa.gov/node/194191
 END:VEVENT
 BEGIN:VEVENT
-UID:54872815-95d4-4754-bad0-6575053adaad
+UID:2979a2fb-5e58-49a5-8ac9-28bafc199383
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270228T190000Z
 DTEND:20270228T200000Z
 SUMMARY:Lecture: Weird and Wonderful Animals on Etruscan Mirrors
@@ -1409,9 +1755,9 @@ DESCRIPTION:Etruscan mirrors (most date to ca. 500-200 BCE) are an importa
 URL;VALUE=URI:https://www.tampa.gov/node/197216
 END:VEVENT
 BEGIN:VEVENT
-UID:c264276d-a39f-47a8-a4a5-73323dee8b38
+UID:a474bd16-1f93-4381-93b3-b629a572cd3d
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
 DTSTART:20270306T160000Z
 DTEND:20270306T190000Z
 SUMMARY:After the Storm: Free Mold Prevention Workshop for Tampa Homeowner
@@ -1430,9 +1776,43 @@ DESCRIPTION:Free public workshop for Tampa homeowners\, landlords\, and pr
 URL;VALUE=URI:https://www.tampa.gov/node/197881
 END:VEVENT
 BEGIN:VEVENT
-UID:3494bcec-fe26-4bed-965f-283b47c8bb87
+UID:5ed15850-bb1f-4aac-911a-0c16a2aa5b43
 SEQUENCE:0
-DTSTAMP:20261211T000357Z
+DTSTAMP:20261212T000344Z
+DTSTART:20270316T220000Z
+DTEND:20270317T010000Z
+SUMMARY:Figure Drawing Study
+LOCATION:120 W Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Work in your drawing and painting media of choice or explore n
+ ew ones. In these three-hour instructor-guided single-session classes\, st
+ udents will learn the fundamentals and expand their 2D knowledge while cre
+ ating images from life. Learn the basics and grow your techniques with tai
+ lored instruction and live model sessions. Ages 18 All skill levels Drawin
+ g materials provided. These classes do have live Nude Models. \n\nPermalin
+ k: https://www.tampa.gov/node/198971
+URL;VALUE=URI:https://www.tampa.gov/node/198971
+END:VEVENT
+BEGIN:VEVENT
+UID:b36ec108-7496-476d-aeaf-1c05dcf8fdc1
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270318T220000Z
+DTEND:20270319T010000Z
+SUMMARY:Remix: Suchitra Mattai
+LOCATION:120 West Gasparilla Plaza Tampa \, FL 33602 United States
+DESCRIPTION:Remix is a series of make-and-take art workshops for adults in
+ spired by the Museums current exhibitions with a new project every month. 
+ This months project will be inspired by our Suchitra Mattai: To Leave a Tr
+ ace Exhibition. Focusing on Fabric scrap weaving we will create textured t
+ apestries. Workshops are designed to be enjoyed by participants of any ski
+ ll level\, and all materials are provided. Ages 18 all skill levels. \n\nP
+ ermalink: https://www.tampa.gov/node/199106
+URL;VALUE=URI:https://www.tampa.gov/node/199106
+END:VEVENT
+BEGIN:VEVENT
+UID:b8456b22-7a00-488a-a642-105b030be767
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
 DTSTART:20270320T140000Z
 DTEND:20270320T200000Z
 SUMMARY:Alchemy of Beeswax: Building Relief\, Depth Texture
@@ -1444,5 +1824,27 @@ DESCRIPTION:Come join the fun as we take a 2 day deep-dive into the world
  nsional work. All experience levels welcome. Ages 18 \n\nPermalink: https:
  //www.tampa.gov/node/198766
 URL;VALUE=URI:https://www.tampa.gov/node/198766
+END:VEVENT
+BEGIN:VEVENT
+UID:323b27a3-2a41-4a3b-8222-09db89bb1bb3
+SEQUENCE:0
+DTSTAMP:20261212T000344Z
+DTSTART:20270330T170000Z
+DTEND:20270330T200000Z
+SUMMARY:Studio 55 - Redefining Quilts
+LOCATION:120 W Gasparilla Plaza Tampa FL 33602 Tampa \, FL 33602 United St
+ ates
+DESCRIPTION:Inspired by the expressive artwork of Purvis Young\, this cour
+ se explores quilting as a powerful form of personal storytelling. Create a
+  contemporary art quilt that incorporates meaningful fabrics\, photographs
+ \, mementos\, and other materials that reflect your life experiences and u
+ nique perspective. Along the way\, students will learn foundational quilti
+ ng techniques including piecing\, appliqu\, fusing\, and binding while dis
+ covering how quilts can serve as both works of art and personal narratives
+ . Whether youre an experienced maker or new to quilting\, youll leave with
+  a one-of-a-kind piece that celebrates your story. Ages 55 All supplies an
+ d sewing machines provided. \n\nPermalink: https://www.tampa.gov/node/1989
+ 06
+URL;VALUE=URI:https://www.tampa.gov/node/198906
 END:VEVENT
 END:VCALENDAR
