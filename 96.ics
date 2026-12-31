@@ -5,9 +5,9 @@ NAME:Tampa Calendar - Public Meetings
 X-WR-CALNAME:Tampa Calendar - Public Meetings
 X-WR-CALDESC:Community events in Tampa for Public Meetings
 BEGIN:VEVENT
-UID:826b4215-d6b4-4772-a31f-8db520d16cc8
+UID:b6b5a0c8-922a-4ac4-aa10-42e96e00ee64
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261202T140000Z
 DTEND:20261202T150000Z
 SUMMARY:Public Art Committee
@@ -20,9 +20,9 @@ DESCRIPTION:Notice: City of Tampa\, Public Art Committee Wednesday\, Decem
 URL;VALUE=URI:https://www.tampa.gov/node/198371
 END:VEVENT
 BEGIN:VEVENT
-UID:c314fc1d-f536-4c16-b5dd-fd3a6685cc5f
+UID:19cf9d18-ce50-4035-94fd-cdde9966b66b
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261203T140000Z
 DTEND:20261203T140000Z
 SUMMARY:City Council Regular Agenda
@@ -74,9 +74,35 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING TAMPA CITY COUNCIL REGULAR AGENDA Dat
 URL;VALUE=URI:https://www.tampa.gov/node/198406
 END:VEVENT
 BEGIN:VEVENT
-UID:6062aeda-ed32-4dbe-8cab-23b0ca9feb9e
+UID:a9bb1048-5082-417b-be34-34035fcd0431
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
+DTSTART:20261203T193000Z
+DTEND:20261203T193000Z
+SUMMARY:SLBE Review Committee: Sheltered Market Program
+LOCATION:Tampa \, FL United States
+DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET 
+ PROGRAM Time Date: 2:30 P.M. Thursday\, December\, 10th 2026 2:30 P.M. Thu
+ rsday\, December\, 17th 2026 2:30 P.M. Thursday\, December\, 31st 2026 Loc
+ ation: 2nd Floor\, Trophy Case Conference Room Hanna Avenue City Center 25
+ 55 E. Hanna Avenue Tampa\, FL 33610 Topic: To review projects eligible for
+  solicitation as a Sheltered Market Procurement pursuant to the City of Ta
+ mpas Equal Business Opportunity Program. Contact: Jose Valdez at 813-274-5
+ 543 or Jose.Valdeztampagov.net (mailto:Jose.Valdeztampagov.net) Note: All 
+ meetings are open to the public. Any person who decides to appeal any deci
+ sion made with respect to any matter considered at this public hearing or 
+ meeting are advised\, in accordance with Section 286.0105\, Florida Statut
+ es\, that they will need a record of the proceedings\, and for such purpos
+ e may need to hire a court reporter to ensure that a verbatim record of th
+ e proceeding is made\, which record includes the testimony and evidence up
+ on which the appeal is to be based. \n\nPermalink: https://www.tampa.gov/n
+ ode/198931
+URL;VALUE=URI:https://www.tampa.gov/node/198931
+END:VEVENT
+BEGIN:VEVENT
+UID:7c71769a-46e2-42e7-aef8-3e69bd9f994b
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
 DTSTART:20261203T220100Z
 DTEND:20261203T220100Z
 SUMMARY:City Council Evening Meeting Quasi-Judicial Land Use Hearings
@@ -124,35 +150,9 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING TAMPA CITY COUNCIL EVENING MEETING QU
 URL;VALUE=URI:https://www.tampa.gov/node/198661
 END:VEVENT
 BEGIN:VEVENT
-UID:8c3f4d7f-0d61-4e74-a6ee-c71ef7607b32
+UID:77d0d915-7a8e-4360-a23d-ff5450ddebd1
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261203T193000Z
-DTEND:20261203T193000Z
-SUMMARY:SLBE Review Committee: Sheltered Market Program
-LOCATION:Tampa \, FL United States
-DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET 
- PROGRAM Time Date: 2:30 P.M. Thursday\, December\, 10th 2026 2:30 P.M. Thu
- rsday\, December\, 17th 2026 2:30 P.M. Thursday\, December\, 31st 2026 Loc
- ation: 2nd Floor\, Trophy Case Conference Room Hanna Avenue City Center 25
- 55 E. Hanna Avenue Tampa\, FL 33610 Topic: To review projects eligible for
-  solicitation as a Sheltered Market Procurement pursuant to the City of Ta
- mpas Equal Business Opportunity Program. Contact: Jose Valdez at 813-274-5
- 543 or Jose.Valdeztampagov.net (mailto:Jose.Valdeztampagov.net) Note: All 
- meetings are open to the public. Any person who decides to appeal any deci
- sion made with respect to any matter considered at this public hearing or 
- meeting are advised\, in accordance with Section 286.0105\, Florida Statut
- es\, that they will need a record of the proceedings\, and for such purpos
- e may need to hire a court reporter to ensure that a verbatim record of th
- e proceeding is made\, which record includes the testimony and evidence up
- on which the appeal is to be based. \n\nPermalink: https://www.tampa.gov/n
- ode/198931
-URL;VALUE=URI:https://www.tampa.gov/node/198931
-END:VEVENT
-BEGIN:VEVENT
-UID:d819e2d6-bc06-4646-ad70-a82f10533dd3
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261207T183000Z
 DTEND:20261207T183000Z
 SUMMARY:Civil Service Board
@@ -176,9 +176,9 @@ DESCRIPTION:CIVIL SERVICE BOARD CITY OF TAMPA\, HILLSBOROUGH COUNTY\, FLOR
 URL;VALUE=URI:https://www.tampa.gov/node/198331
 END:VEVENT
 BEGIN:VEVENT
-UID:e84294c6-bee5-4f04-8cf3-32f3981036e0
+UID:ee20a448-75ea-47a6-9de1-7e9d565fd993
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261207T223000Z
 DTEND:20261207T223000Z
 SUMMARY:Architectural Review Commission
@@ -199,25 +199,9 @@ DESCRIPTION:CITY OF TAMPA ARCHITECTURAL REVIEW COMMISSION NOTICE OF PUBLIC
 URL;VALUE=URI:https://www.tampa.gov/node/198411
 END:VEVENT
 BEGIN:VEVENT
-UID:e7c335e6-80fe-44e1-a297-4f16001abb80
+UID:fcc96b0b-1509-418a-9f5a-19da377a6126
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261208T193000Z
-DTEND:20261208T210000Z
-SUMMARY:1st Evaluation Committee Meeting
-LOCATION:Tampa \, FL United States
-DESCRIPTION:1 st EVALUATION COMMITTEE MEETING  EXTERNAL AUDITING SERVICES\
- , RFP 26-P-00377 Date: DECEMBER 8\, 2026 Time: 2:30PM  4:00PM Location: 1 
- ST FLOOR\, OLD CITY HALL\, SISTER CITIES CONFERENCE ROOM 315 E. KENNEDY BL
- VD. TAMPA\, FL 33602 CONTACT: ERYN BERG\, CERTIFIED SENIOR PROCUREMENT ANA
- LYST CITY OF TAMPA PURCHASING DEPARTMENT 2555 E HANNA AVENUE\, 2 nd Floor 
- (813) 274-8832 \n\nPermalink: https://www.tampa.gov/node/198376
-URL;VALUE=URI:https://www.tampa.gov/node/198376
-END:VEVENT
-BEGIN:VEVENT
-UID:5cb785de-3ba2-492c-9e1d-9ea7fd847dc3
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261208T200000Z
 DTEND:20261208T200000Z
 SUMMARY:CCNA SelectionCertification Committee
@@ -236,9 +220,25 @@ DESCRIPTION:Notice - Meeting of CCNA SelectionCertification Committee Time
 URL;VALUE=URI:https://www.tampa.gov/node/198946
 END:VEVENT
 BEGIN:VEVENT
-UID:cd915858-ed6a-408a-95e5-269eb15fe411
+UID:8e9a3266-e0c5-47bc-a939-b179b4a01cdd
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
+DTSTART:20261208T193000Z
+DTEND:20261208T210000Z
+SUMMARY:1st Evaluation Committee Meeting
+LOCATION:Tampa \, FL United States
+DESCRIPTION:1 st EVALUATION COMMITTEE MEETING  EXTERNAL AUDITING SERVICES\
+ , RFP 26-P-00377 Date: DECEMBER 8\, 2026 Time: 2:30PM  4:00PM Location: 1 
+ ST FLOOR\, OLD CITY HALL\, SISTER CITIES CONFERENCE ROOM 315 E. KENNEDY BL
+ VD. TAMPA\, FL 33602 CONTACT: ERYN BERG\, CERTIFIED SENIOR PROCUREMENT ANA
+ LYST CITY OF TAMPA PURCHASING DEPARTMENT 2555 E HANNA AVENUE\, 2 nd Floor 
+ (813) 274-8832 \n\nPermalink: https://www.tampa.gov/node/198376
+URL;VALUE=URI:https://www.tampa.gov/node/198376
+END:VEVENT
+BEGIN:VEVENT
+UID:fc506d13-3a51-4dbd-8d09-bd7e560193e8
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
 DTSTART:20261209T223000Z
 DTEND:20261209T223000Z
 SUMMARY:Architectural Review Commission
@@ -260,9 +260,9 @@ DESCRIPTION:CITY OF TAMPA ARCHITECTURAL REVIEW COMMISSION NOTICE OF PUBLIC
 URL;VALUE=URI:https://www.tampa.gov/node/198416
 END:VEVENT
 BEGIN:VEVENT
-UID:c187f31a-bd58-4180-b8a0-e15b956b8b6f
+UID:64a4e9ee-d062-48fa-b4e3-f0fd4b2ad91e
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261210T220100Z
 DTEND:20261210T220100Z
 SUMMARY:City Council Evening Meeting Quasi-Judicial Land Use Hearings
@@ -310,9 +310,9 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING TAMPA CITY COUNCIL EVENING MEETING QU
 URL;VALUE=URI:https://www.tampa.gov/node/198701
 END:VEVENT
 BEGIN:VEVENT
-UID:2e1effb6-28f0-4f60-9367-e0a64116ef36
+UID:c6a196d1-fa66-4f27-95b9-e80495241978
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261210T200000Z
 DTEND:20261210T200000Z
 SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
@@ -333,9 +333,9 @@ DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
 URL;VALUE=URI:https://www.tampa.gov/node/198936
 END:VEVENT
 BEGIN:VEVENT
-UID:c6b8e5b0-85de-4d91-99eb-675c70f5d497
+UID:d2536e5a-0434-431f-8295-4f5481acdba9
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261210T193000Z
 DTEND:20261210T193000Z
 SUMMARY:SLBE Review Committee: Sheltered Market Program
@@ -359,9 +359,9 @@ DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET
 URL;VALUE=URI:https://www.tampa.gov/node/198931
 END:VEVENT
 BEGIN:VEVENT
-UID:d9261446-489c-44f9-a9a2-c3122ed08f87
+UID:87ceb289-1593-4d0b-bcf1-3c3af9d98515
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261210T140000Z
 DTEND:20261210T140000Z
 SUMMARY:Community Redevelopment Agency Regular Meeting
@@ -402,9 +402,9 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING CITY OF TAMPA COMMUNITY REDEVELOPMENT
 URL;VALUE=URI:https://www.tampa.gov/node/198711
 END:VEVENT
 BEGIN:VEVENT
-UID:6a1dfffc-4c30-445a-879b-f3b377ada6a5
+UID:8dcc2cb1-370f-400d-805d-dc045324dd48
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261211T143000Z
 DTEND:20261211T143000Z
 SUMMARY:Citizens Advisory Budget And Finance Committee
@@ -428,33 +428,9 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING CITY COUNCIL CITIZENS ADVISORY BUDGET
 URL;VALUE=URI:https://www.tampa.gov/node/198941
 END:VEVENT
 BEGIN:VEVENT
-UID:652fc78f-d9fd-4dd6-9c0c-57f9aa63541b
+UID:4154bdc6-3a4f-46fa-b584-b4c0fc5f185a
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261214T213000Z
-DTEND:20261214T233000Z
-SUMMARY:CANCELLED - Drew Park Signal Box Project Art Selection Committee
-LOCATION:Tampa \, FL United States
-DESCRIPTION:CANCELLED DREW PARK SIGNAL BOX PROJECT ART SELECTION COMMITTEE
-  NOTICE OF PUBLIC MEETING Date: Monday\, December 14th\, 2026 Time: 4:30 p
- .m.  6:30 p.m. Location: Hanna City Center  Riverwalk Conference Room 2555
-  E Hanna Ave\, Tampa\, FL 33610 Agenda: Please contact Cory Robinson at Co
- ry.robinsontampagov.net (mailto:Cory.robinsontampagov.net) Purpose: To rev
- iew designs for the Drew Park Signal Box Project. In accordance with the A
- mericans with Disabilities Act (ADA) and Section 286.26\, Florida Statutes
- \, persons with disabilities needing a reasonable accommodation to partici
- pate in this public hearing or meeting should contact the City of Tampas A
- DA Coordinator at least 48 hours prior to the proceeding. The ADA Coordina
- tor may be contacted via phone at 813-274-3964\, email at TampaADAtampagov
- .net\, (mailto:TampaADAtampagov.net) or by submitting an ADA - Accommodati
- ons Request form available online at tampagov.netADARequest. \n\nPermalink
- : https://www.tampa.gov/node/198926
-URL;VALUE=URI:https://www.tampa.gov/node/198926
-END:VEVENT
-BEGIN:VEVENT
-UID:866128ed-da84-4915-9bff-5a6f9d5a468f
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261214T210000Z
 DTEND:20261215T000000Z
 SUMMARY:CANCELLED - CRA Community Workshop
@@ -482,9 +458,33 @@ DESCRIPTION:CANCELLED - TAMPA COMMUNITY REDEVELOPMENT AGENCY CRA COMMUNITY
 URL;VALUE=URI:https://www.tampa.gov/node/198826
 END:VEVENT
 BEGIN:VEVENT
-UID:7d44a4d9-0538-4638-ba65-e4eae5629b13
+UID:b23577d8-65ab-48db-88d9-eb947900cea4
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
+DTSTART:20261214T213000Z
+DTEND:20261214T233000Z
+SUMMARY:CANCELLED - Drew Park Signal Box Project Art Selection Committee
+LOCATION:Tampa \, FL United States
+DESCRIPTION:CANCELLED DREW PARK SIGNAL BOX PROJECT ART SELECTION COMMITTEE
+  NOTICE OF PUBLIC MEETING Date: Monday\, December 14th\, 2026 Time: 4:30 p
+ .m.  6:30 p.m. Location: Hanna City Center  Riverwalk Conference Room 2555
+  E Hanna Ave\, Tampa\, FL 33610 Agenda: Please contact Cory Robinson at Co
+ ry.robinsontampagov.net (mailto:Cory.robinsontampagov.net) Purpose: To rev
+ iew designs for the Drew Park Signal Box Project. In accordance with the A
+ mericans with Disabilities Act (ADA) and Section 286.26\, Florida Statutes
+ \, persons with disabilities needing a reasonable accommodation to partici
+ pate in this public hearing or meeting should contact the City of Tampas A
+ DA Coordinator at least 48 hours prior to the proceeding. The ADA Coordina
+ tor may be contacted via phone at 813-274-3964\, email at TampaADAtampagov
+ .net\, (mailto:TampaADAtampagov.net) or by submitting an ADA - Accommodati
+ ons Request form available online at tampagov.netADARequest. \n\nPermalink
+ : https://www.tampa.gov/node/198926
+URL;VALUE=URI:https://www.tampa.gov/node/198926
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a253d4-f803-42a4-b025-98e1ed827619
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
 DTSTART:20261216T140000Z
 DTEND:20261216T140000Z
 SUMMARY:Public Nuisance Abatement Board
@@ -509,9 +509,58 @@ DESCRIPTION:PUBLIC NUISANCE ABATEMENT BOARD CITY OF TAMPA\, HILLSBOROUGH C
 URL;VALUE=URI:https://www.tampa.gov/node/199306
 END:VEVENT
 BEGIN:VEVENT
-UID:8707f687-b238-44ad-a71f-33bf0134b0bc
+UID:c1a98fe4-a2e1-4aeb-89fd-9fccb5649086
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
+DTSTART:20261217T200000Z
+DTEND:20261217T200000Z
+SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
+LOCATION:Tampa \, FL United States
+DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
+ TRACTS Time Date: 3:00 P.M. Thursday\, December\, 31st 2026 Topic: To revi
+ ew projects eligible for application of subcontract participation goals pu
+ rsuant to the City of Tampas Equal Business Opportunity Program. Contact: 
+ Jose Valdez at 813-274-5543 or Jose.Valdeztampagov.net (mailto:Jose.Valdez
+ tampagov.net) Note: All meetings are open to the public. Any person who de
+ cides to appeal any decision made with respect to any matter considered at
+  this public hearing or meeting are advised\, in accordance with Section 2
+ 86.0105\, Florida Statutes\, that they will need a record of the proceedin
+ gs\, and for such purpose may need to hire a court reporter to ensure that
+  a verbatim record of the proceeding is made\, which record includes the t
+ estimony and evidence upon which the appeal is to be based. \n\nPermalink:
+  https://www.tampa.gov/node/198936
+URL;VALUE=URI:https://www.tampa.gov/node/198936
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa026aa-278a-40d0-a5a4-cca244dd1766
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
+DTSTART:20261217T193000Z
+DTEND:20261217T193000Z
+SUMMARY:SLBE Review Committee: Sheltered Market Program
+LOCATION:Tampa \, FL United States
+DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET 
+ PROGRAM Time Date: 2:30 P.M. Thursday\, December\, 10th 2026 2:30 P.M. Thu
+ rsday\, December\, 17th 2026 2:30 P.M. Thursday\, December\, 31st 2026 Loc
+ ation: 2nd Floor\, Trophy Case Conference Room Hanna Avenue City Center 25
+ 55 E. Hanna Avenue Tampa\, FL 33610 Topic: To review projects eligible for
+  solicitation as a Sheltered Market Procurement pursuant to the City of Ta
+ mpas Equal Business Opportunity Program. Contact: Jose Valdez at 813-274-5
+ 543 or Jose.Valdeztampagov.net (mailto:Jose.Valdeztampagov.net) Note: All 
+ meetings are open to the public. Any person who decides to appeal any deci
+ sion made with respect to any matter considered at this public hearing or 
+ meeting are advised\, in accordance with Section 286.0105\, Florida Statut
+ es\, that they will need a record of the proceedings\, and for such purpos
+ e may need to hire a court reporter to ensure that a verbatim record of th
+ e proceeding is made\, which record includes the testimony and evidence up
+ on which the appeal is to be based. \n\nPermalink: https://www.tampa.gov/n
+ ode/198931
+URL;VALUE=URI:https://www.tampa.gov/node/198931
+END:VEVENT
+BEGIN:VEVENT
+UID:e72c172b-6292-4883-833a-0f657a96075b
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
 DTSTART:20261217T140000Z
 DTEND:20261217T140000Z
 SUMMARY:Council Regular Agenda
@@ -563,58 +612,9 @@ DESCRIPTION:NOTICE OF PUBLIC MEETING TAMPA CITY COUNCIL REGULAR AGENDA Dat
 URL;VALUE=URI:https://www.tampa.gov/node/199361
 END:VEVENT
 BEGIN:VEVENT
-UID:1f175e9f-ea40-4cda-a56c-48771d80d3c2
+UID:405fbde4-a4c4-44a9-99c4-0afc250c1a73
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261217T200000Z
-DTEND:20261217T200000Z
-SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
-LOCATION:Tampa \, FL United States
-DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
- TRACTS Time Date: 3:00 P.M. Thursday\, December\, 31st 2026 Topic: To revi
- ew projects eligible for application of subcontract participation goals pu
- rsuant to the City of Tampas Equal Business Opportunity Program. Contact: 
- Jose Valdez at 813-274-5543 or Jose.Valdeztampagov.net (mailto:Jose.Valdez
- tampagov.net) Note: All meetings are open to the public. Any person who de
- cides to appeal any decision made with respect to any matter considered at
-  this public hearing or meeting are advised\, in accordance with Section 2
- 86.0105\, Florida Statutes\, that they will need a record of the proceedin
- gs\, and for such purpose may need to hire a court reporter to ensure that
-  a verbatim record of the proceeding is made\, which record includes the t
- estimony and evidence upon which the appeal is to be based. \n\nPermalink:
-  https://www.tampa.gov/node/198936
-URL;VALUE=URI:https://www.tampa.gov/node/198936
-END:VEVENT
-BEGIN:VEVENT
-UID:bc9bb49b-bb24-4a37-a7dd-72471a72f7b1
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261217T193000Z
-DTEND:20261217T193000Z
-SUMMARY:SLBE Review Committee: Sheltered Market Program
-LOCATION:Tampa \, FL United States
-DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET 
- PROGRAM Time Date: 2:30 P.M. Thursday\, December\, 10th 2026 2:30 P.M. Thu
- rsday\, December\, 17th 2026 2:30 P.M. Thursday\, December\, 31st 2026 Loc
- ation: 2nd Floor\, Trophy Case Conference Room Hanna Avenue City Center 25
- 55 E. Hanna Avenue Tampa\, FL 33610 Topic: To review projects eligible for
-  solicitation as a Sheltered Market Procurement pursuant to the City of Ta
- mpas Equal Business Opportunity Program. Contact: Jose Valdez at 813-274-5
- 543 or Jose.Valdeztampagov.net (mailto:Jose.Valdeztampagov.net) Note: All 
- meetings are open to the public. Any person who decides to appeal any deci
- sion made with respect to any matter considered at this public hearing or 
- meeting are advised\, in accordance with Section 286.0105\, Florida Statut
- es\, that they will need a record of the proceedings\, and for such purpos
- e may need to hire a court reporter to ensure that a verbatim record of th
- e proceeding is made\, which record includes the testimony and evidence up
- on which the appeal is to be based. \n\nPermalink: https://www.tampa.gov/n
- ode/198931
-URL;VALUE=URI:https://www.tampa.gov/node/198931
-END:VEVENT
-BEGIN:VEVENT
-UID:7bf60cf3-05d0-42e1-b9be-46f78b7174f4
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261224T200000Z
 DTEND:20261224T200000Z
 SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
@@ -635,9 +635,9 @@ DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
 URL;VALUE=URI:https://www.tampa.gov/node/198936
 END:VEVENT
 BEGIN:VEVENT
-UID:1d9c396b-a911-4cdf-ae4c-5429cc155ec6
+UID:275a6c40-2a2d-40bc-a64f-4cc01fa16e09
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261224T193000Z
 DTEND:20261224T193000Z
 SUMMARY:SLBE Review Committee: Sheltered Market Program
@@ -661,9 +661,9 @@ DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET
 URL;VALUE=URI:https://www.tampa.gov/node/198931
 END:VEVENT
 BEGIN:VEVENT
-UID:933c100d-4eb8-491b-aa81-302e590edefd
+UID:b99d0e8c-1a4c-42d7-9cba-e72868df76c9
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20261230T200000Z
 DTEND:20261230T200000Z
 SUMMARY:CANCELLED - Evaluation Committee Meeting
@@ -677,9 +677,32 @@ DESCRIPTION:CANCELLED - Public Meeting Notice Event: Evaluation Committee
 URL;VALUE=URI:https://www.tampa.gov/node/199916
 END:VEVENT
 BEGIN:VEVENT
-UID:f34143ea-5a7b-4d1c-8b27-5dfbdcf21aa8
+UID:274bcbb5-6a44-43d2-b714-7852ea41912b
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
+DTSTART:20261231T200000Z
+DTEND:20261231T200000Z
+SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
+LOCATION:Tampa \, FL United States
+DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
+ TRACTS Time Date: 3:00 P.M. Thursday\, December\, 31st 2026 Topic: To revi
+ ew projects eligible for application of subcontract participation goals pu
+ rsuant to the City of Tampas Equal Business Opportunity Program. Contact: 
+ Jose Valdez at 813-274-5543 or Jose.Valdeztampagov.net (mailto:Jose.Valdez
+ tampagov.net) Note: All meetings are open to the public. Any person who de
+ cides to appeal any decision made with respect to any matter considered at
+  this public hearing or meeting are advised\, in accordance with Section 2
+ 86.0105\, Florida Statutes\, that they will need a record of the proceedin
+ gs\, and for such purpose may need to hire a court reporter to ensure that
+  a verbatim record of the proceeding is made\, which record includes the t
+ estimony and evidence upon which the appeal is to be based. \n\nPermalink:
+  https://www.tampa.gov/node/198936
+URL;VALUE=URI:https://www.tampa.gov/node/198936
+END:VEVENT
+BEGIN:VEVENT
+UID:b636551d-21ee-408a-b18e-e31b77afff67
+SEQUENCE:0
+DTSTAMP:20261231T000256Z
 DTSTART:20261231T193000Z
 DTEND:20261231T193000Z
 SUMMARY:SLBE Review Committee: Sheltered Market Program
@@ -703,32 +726,9 @@ DESCRIPTION:Public Meeting Notice SLBE REVIEW COMMITTEE: SHELTERED MARKET
 URL;VALUE=URI:https://www.tampa.gov/node/198931
 END:VEVENT
 BEGIN:VEVENT
-UID:34ee9e0c-9f33-4082-b798-ec8acdf4217d
+UID:806fc04d-58b8-4024-8066-4464650c77c9
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
-DTSTART:20261231T200000Z
-DTEND:20261231T200000Z
-SUMMARY:Cancelled - Goal Setting Committee: Subcontracts
-LOCATION:Tampa \, FL United States
-DESCRIPTION:Cancelled Public Meeting Notice GOAL SETTING COMMITTEE: SUBCON
- TRACTS Time Date: 3:00 P.M. Thursday\, December\, 31st 2026 Topic: To revi
- ew projects eligible for application of subcontract participation goals pu
- rsuant to the City of Tampas Equal Business Opportunity Program. Contact: 
- Jose Valdez at 813-274-5543 or Jose.Valdeztampagov.net (mailto:Jose.Valdez
- tampagov.net) Note: All meetings are open to the public. Any person who de
- cides to appeal any decision made with respect to any matter considered at
-  this public hearing or meeting are advised\, in accordance with Section 2
- 86.0105\, Florida Statutes\, that they will need a record of the proceedin
- gs\, and for such purpose may need to hire a court reporter to ensure that
-  a verbatim record of the proceeding is made\, which record includes the t
- estimony and evidence upon which the appeal is to be based. \n\nPermalink:
-  https://www.tampa.gov/node/198936
-URL;VALUE=URI:https://www.tampa.gov/node/198936
-END:VEVENT
-BEGIN:VEVENT
-UID:2248d803-eca1-49c4-8ffd-bff4d38fecce
-SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270104T223000Z
 DTEND:20270104T223000Z
 SUMMARY:CANCELLED - Architectural Review Commission
@@ -749,9 +749,9 @@ DESCRIPTION:CITY OF TAMPA ARCHITECTURAL REVIEW COMMISSION CANCELLATION NOT
 URL;VALUE=URI:https://www.tampa.gov/node/199946
 END:VEVENT
 BEGIN:VEVENT
-UID:6f5fdaf2-2a6b-4dfe-9441-7ea5f75372ed
+UID:f1b31f5c-7a07-45fd-b7fe-c376fc0ed2fc
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270106T223000Z
 DTEND:20270106T223000Z
 SUMMARY:Architectural Review Commission
@@ -772,9 +772,9 @@ DESCRIPTION:CITY OF TAMPA ARCHITECTURAL REVIEW COMMISSION NOTICE OF PUBLIC
 URL;VALUE=URI:https://www.tampa.gov/node/199951
 END:VEVENT
 BEGIN:VEVENT
-UID:d4e6218d-de11-4f8c-ac7c-fbcc47f32bb6
+UID:0021f119-8fef-4064-825b-c1bcd7099037
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270108T143000Z
 DTEND:20270108T143000Z
 SUMMARY:Procurement Protest - Notice of Hearing
@@ -801,9 +801,9 @@ DESCRIPTION:NOTICE OF HEARING Procurement Protest\, Code of Ordinances 2-2
 URL;VALUE=URI:https://www.tampa.gov/node/199311
 END:VEVENT
 BEGIN:VEVENT
-UID:7266816f-055c-47d4-b2ad-28fcbc08623f
+UID:7bb2fa4d-1d15-492e-b9df-646e4aff43b5
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270114T200000Z
 DTEND:20270114T200000Z
 SUMMARY:Ethics Commission
@@ -824,9 +824,9 @@ DESCRIPTION:CITY OF TAMPA ETHICS COMMISSION PUBLIC MEETING Date: January 1
 URL;VALUE=URI:https://www.tampa.gov/node/197221
 END:VEVENT
 BEGIN:VEVENT
-UID:e6772911-e895-4374-97ea-0c0535f7081a
+UID:c77c6edc-de6c-4e46-99ed-ef5bf0b7a40c
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270119T220000Z
 DTEND:20270119T220000Z
 SUMMARY:Public Meeting Notice
@@ -841,9 +841,9 @@ DESCRIPTION:Public Meeting Notice Natural Resources Advisory Committee Mee
 URL;VALUE=URI:https://www.tampa.gov/node/199956
 END:VEVENT
 BEGIN:VEVENT
-UID:86b99309-c4a8-440b-aa8c-ad043fac2677
+UID:36fcaa35-ab27-4e05-89f2-be36a2037e33
 SEQUENCE:0
-DTSTAMP:20261230T000307Z
+DTSTAMP:20261231T000256Z
 DTSTART:20270120T150000Z
 DTEND:20270120T170000Z
 SUMMARY:CANCELLED - 1st Scoring Evaluation Committee Meeting
